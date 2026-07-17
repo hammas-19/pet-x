@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Placeholder contact form preview with no live message delivery." />
+    <link rel="canonical" href="https://example.invalid/contact/" />
+    <meta property="og:title" content="Contact Preview | Pawspective" />
+    <meta property="og:type" content="website" />
+    <title>Contact | Pawspective</title>
+    <link rel="stylesheet" href="/src/styles/site.css" />
+</head>
+
+<body>
+    <header class="static-page-header"><nav class="site-container static-page-nav"><a class="static-page-logo" href="/"><span class="static-page-logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.5" r="2.5"/><circle cx="18.5" cy="8.5" r="2.5"/><circle cx="4.5" cy="9.5" r="2.5"/><path d="M7 16.5c0-2.1 2.2-3.5 5-3.5s5 1.4 5 3.5c0 1.8-1.5 3-5 3s-5-1.2-5-3Z"/></svg></span><span>Pawspective<span class="static-page-brand-beta">BETA</span></span></a><div class="static-page-links"><a href="/services/">Services</a><a href="/#how-it-works">How it works</a><a href="/pricing/">Pricing</a><a href="/resources/">Resources</a><a href="/verify-letter/">Verify letter</a></div><a class="static-page-cta" href="/">Check eligibility <span aria-hidden="true">→</span></a></nav></header>
+    <main id="main-content">
+        <section class="section bg-slate-50">
+            <div class="site-container mx-auto max-w-3xl text-center">
+                <p class="eyebrow">Contact preview</p>
+                <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Questions should have a calm place to land.
+                </h1>
+                <p class="section-copy mx-auto">This is a UI preview only. It does not send messages and contains no
+                    production contact details.</p>
+            </div>
+        </section>
+        <section class="section bg-white">
+            <div class="site-container mx-auto max-w-2xl">
+                <form data-placeholder-form data-result-message="Preview complete. Your message was not sent or stored."
+                    class="card card-elevated grid gap-5" novalidate>
+                    <div class="grid gap-5 sm:grid-cols-2">
+                        <div><label class="field-label" for="contact-name">Name</label><input class="field-input"
+                                id="contact-name" name="name" required />
+                            <p data-form-error class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+                        </div>
+                        <div><label class="field-label" for="contact-email">Email</label><input class="field-input"
+                                id="contact-email" name="email" type="email" required />
+                            <p data-form-error class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+                        </div>
+                    </div>
+                    <div><label class="field-label" for="contact-topic">Topic</label><select class="field-input"
+                            id="contact-topic" name="topic" required>
+                            <option value="">Select a topic</option>
+                            <option>ESA information</option>
+                            <option>PSD information</option>
+                            <option>Housing education</option>
+                            <option>Other preview question</option>
+                        </select>
+                        <p data-form-error class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+                    </div>
+                    <div class="hidden" aria-hidden="true"><label for="website">Website</label><input id="website"
+                            name="website" tabindex="-1" autocomplete="off" /></div>
+                    <div><label class="field-label" for="contact-message">Message</label><textarea
+                            class="field-input min-h-32 py-3" id="contact-message" name="message" required></textarea>
+                        <p data-form-error class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
+                    </div><button class="btn btn-primary" type="submit">Send preview message</button>
+                    <p data-form-result class="hidden rounded-xl bg-wellness-50 p-4 text-sm leading-6 text-wellness-700"
+                        role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="border-t border-slate-200 bg-white py-6"><div class="site-container text-sm text-slate-500">Pawspective preview</div></footer>
+<script type="module" src="/src/js/smooth-scroll.js"></script>
+</body>
+
+</html>
