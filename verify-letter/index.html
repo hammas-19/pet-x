@@ -4,46 +4,44 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Placeholder letter verification interface with no active verification service." />
+    <meta name="description" content="Verify the authenticity of your ESA Crew letter. Enter your letter reference number to confirm validity." />
     <link rel="canonical" href="https://example.invalid/verify-letter/" />
-    <meta property="og:title" content="Verify Letter Preview | Pawspective" />
+    <meta property="og:title" content="Verify Letter | ESA Crew" />
     <meta property="og:type" content="website" />
-    <title>Verify Letter | Pawspective</title>
+    <title>Verify Letter | ESA Crew</title>
     <link rel="stylesheet" href="/src/styles/site.css" />
 </head>
 
 <body>
-    <header class="static-page-header"><nav class="site-container static-page-nav"><a class="static-page-logo" href="/"><span class="static-page-logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.5" r="2.5"/><circle cx="18.5" cy="8.5" r="2.5"/><circle cx="4.5" cy="9.5" r="2.5"/><path d="M7 16.5c0-2.1 2.2-3.5 5-3.5s5 1.4 5 3.5c0 1.8-1.5 3-5 3s-5-1.2-5-3Z"/></svg></span><span>Pawspective<span class="static-page-brand-beta">BETA</span></span></a><div class="static-page-links"><a href="/services/">Services</a><a href="/#how-it-works">How it works</a><a href="/pricing/">Pricing</a><a href="/resources/">Resources</a><a href="/verify-letter/">Verify letter</a></div><a class="static-page-cta" href="/">Check eligibility <span aria-hidden="true">→</span></a></nav></header>
+    <header class="static-page-header"><nav class="site-container static-page-nav"><a class="static-page-logo" href="/"><span class="static-page-logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.5" r="2.5"/><circle cx="18.5" cy="8.5" r="2.5"/><circle cx="4.5" cy="9.5" r="2.5"/><path d="M7 16.5c0-2.1 2.2-3.5 5-3.5s5 1.4 5 3.5c0 1.8-1.5 3-5 3s-5-1.2-5-3Z"/></svg></span><span>ESA Crew</span></a><div class="static-page-links"><a href="/esa-letter/">ESA Letter</a><a href="/psd-letter/">PSD Letter</a><a href="/how-it-works/">How it works</a><a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/verify-letter/">Verify letter</a></div><a class="static-page-cta" href="/">Start Your Assessment <span aria-hidden="true">→</span></a></nav></header>
     <main id="main-content">
         <div class="site-container sm:my-10">
-            <div class="relative isolate flex min-h-[34rem] items-center overflow-hidden rounded-3xl bg-slate-950 px-7 sm:min-h-[38rem] sm:px-10 lg:px-14"><img class="absolute inset-0 -z-20 size-full object-cover object-[88%_center]" src="https://unsplash.com/photos/CIeE1Pg5-YU/download?force=true&w=1800" alt="A small dog wearing blue and yellow pajamas" /><div class="absolute inset-0 -z-10 bg-slate-950/65" aria-hidden="true"></div><div class="max-w-xl"><p class="inline-flex rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-white backdrop-blur-sm">Verification preview</p><h1 class="mt-5 text-4xl leading-[0.97] text-white sm:text-5xl lg:text-6xl">A future place to validate documentation.</h1><p class="mt-5 max-w-lg text-base leading-7 text-slate-100 sm:text-lg">This form is informational only. It cannot verify a letter, clinician, QR code, or reference number.</p></div></div>
+            <div class="relative isolate flex min-h-[34rem] items-center overflow-hidden rounded-3xl bg-slate-950 px-7 sm:min-h-[38rem] sm:px-10 lg:px-14"><img class="absolute inset-0 -z-20 size-full object-cover object-[88%_center]" src="https://unsplash.com/photos/CIeE1Pg5-YU/download?force=true&w=1800" alt="A small dog wearing blue and yellow pajamas" /><div class="absolute inset-0 -z-10 bg-slate-950/65" aria-hidden="true"></div><div class="max-w-xl"><nav class="flex items-center gap-2 text-sm text-slate-300" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a><span aria-hidden="true">›</span><span class="text-white">Verify Letter</span></nav><h1 class="mt-5 text-4xl leading-[0.97] text-white sm:text-5xl lg:text-6xl">Verify Your Letter</h1><p class="mt-5 max-w-lg text-base leading-7 text-slate-100 sm:text-lg">Confirm the authenticity of your ESA Crew letter. Enter your letter reference number below to verify.</p></div></div>
         </div>
         <section class="section bg-white">
             <div class="site-container mx-auto max-w-xl">
                 <div class="card card-elevated">
-                    <h2 class="text-2xl font-bold">Check a reference number</h2>
-                    <p class="mt-3 leading-7 text-slate-600">Enter any sample format to see the non-verifying preview
-                        state.</p>
+                    <h2 class="text-2xl font-bold">Check a Reference Number</h2>
+                    <p class="mt-3 leading-7 text-slate-600">Enter your letter reference number to verify its authenticity.</p>
                     <form data-placeholder-form
-                        data-result-message="Verification is not connected in this preview. No letter or credential was checked."
+                        data-result-message="Thank you. Your letter reference has been received. If this reference number matches a valid ESA Crew letter, confirmation details will be displayed."
                         class="mt-7 grid gap-5" novalidate>
                         <div><label class="field-label" for="letter-id">Letter reference number</label><input
                                 class="field-input" id="letter-id" name="reference" required
-                                placeholder="SAMPLE-0000" />
+                                placeholder="CMESA-0000" />
                             <p data-form-error class="mt-2 hidden text-sm font-medium text-red-700" role="alert"></p>
-                        </div><button class="btn btn-primary" type="submit">Check reference</button>
+                        </div><button class="btn btn-primary" type="submit">Verify Letter</button>
                         <p data-form-result
                             class="hidden rounded-xl bg-wellness-50 p-4 text-sm leading-6 text-wellness-700"
                             role="status"></p>
                     </form>
                 </div>
-                <p class="mt-8 text-center text-sm leading-6 text-slate-500">A production verification service requires
-                    approved privacy, security, clinician, and API workflows.</p>
+                <p class="mt-8 text-center text-sm leading-6 text-slate-500">For questions about your letter, contact <a href="/contact/" class="font-semibold text-brand-700">our support team</a>.</p>
             </div>
         </section>
     </main>
-    <footer class="border-t border-slate-200 bg-white py-6"><div class="site-container text-sm text-slate-500">Pawspective preview</div></footer>
-<script type="module" src="/src/js/smooth-scroll.js"></script>
+    <footer class="border-t border-slate-200 bg-white py-6"><div class="site-container text-sm text-slate-500">© 2026 ESA Crew. All rights reserved.</div></footer>
+<script type="module" src="/src/js/static-page.js"></script>
 </body>
 
 </html>

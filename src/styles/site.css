@@ -13,7 +13,7 @@
     --surface: #ffffff;
     --brand: #2563eb;
     --wellness: #0d9488;
-    --accent: #ea580c;
+    --accent: #0f766e;
     --success: #16a34a;
     --warning: #f59e0b;
     --danger: #dc2626;
@@ -78,8 +78,8 @@
 .static-page-links { display: flex; align-items: center; gap: 1.5rem; }
 .static-page-links a { color: var(--muted); font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: color 150ms ease; }
 .static-page-links a:hover, .static-page-links a:focus-visible { color: var(--brand); }
-.static-page-cta { justify-self: end; display: inline-flex; min-height: 2.5rem; align-items: center; gap: 0.5rem; border-radius: 999px; background: #ea580c; color: white; padding: 0.5rem 1rem; font-size: 0.875rem; font-weight: 700; line-height: 1.25rem; text-decoration: none; }
-.static-page-cta:hover { background: #f97316; }
+.static-page-cta { justify-self: end; display: inline-flex; min-height: 2.5rem; align-items: center; gap: 0.5rem; border-radius: 999px; background: #0f766e; color: white; padding: 0.5rem 1rem; font-size: 0.875rem; font-weight: 700; line-height: 1.25rem; text-decoration: none; }
+.static-page-cta:hover { background: #169ca8; }
 @media (max-width: 900px) { .static-page-nav { grid-template-columns: 1fr auto; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; } .static-page-links { grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap; } .static-page-cta { grid-column: 2; grid-row: 1; } }
 @media (max-width: 520px) { .static-page-nav { grid-template-columns: 1fr; } .static-page-cta { justify-self: start; grid-column: 1; grid-row: 3; } }
 .header-scrolled { @apply border-slate-200 bg-white/90 shadow-sm backdrop-blur; }

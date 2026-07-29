@@ -2,7 +2,7 @@
 export default {
   content: [
     './index.html',
-    './{services,pricing,verify-letter,resources,contact}/**/*.html',
+    './{services,pricing,verify-letter,resources,contact,esa-letter,psd-letter,how-it-works,blog}/**/*.html',
     './src/**/*.{js,html}'
   ],
   theme: {
@@ -27,9 +27,9 @@ export default {
           700: '#0f766e'
         },
         accent: {
-          400: '#fdba74',
-          500: '#f97316',
-          600: '#ea580c'
+          400: '#1bd3c4',
+          500: '#13978c',
+          600: '#0f766e'
         },
         success: '#16a34a',
         warning: '#f59e0b',
